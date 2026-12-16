@@ -338,7 +338,7 @@ p {
   border-bottom: solid 1px #000000;
 }
 
-.chef::after {
+.chefsec::after {
   content: "シェフ";
 }
 
