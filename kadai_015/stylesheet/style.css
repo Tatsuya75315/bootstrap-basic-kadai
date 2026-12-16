@@ -80,7 +80,7 @@ p {
 
 /* 疑似要素でアイコンを配置。前に配置しています */
 .my_carousel_caption::before {
-  content: url(img/logoSymbol_White.png);
+  content: url(stylesheet/logoSymbol_White.png);
   display: block;
 }
 
@@ -205,7 +205,7 @@ p {
 
 /* ----------------------------------------------- レビュー */
 .review_wrapper {
-  background-image: url(img/background-reviews.jpg);
+  background-image: url(stylesheet/background-reviews.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
